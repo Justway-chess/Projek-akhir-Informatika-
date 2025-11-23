@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - Project Akhir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <div id="menu-screen">
+            <h1>🐍 Snake Game</h1>
+            <p class="subtitle">Project Akhir Web Development</p>
+            
+            <div class="input-group">
+                <label for="playerNameInput">Masukkan Nama:</label>
+                <input type="text" id="playerNameInput" placeholder="Ketik namamu..." autocomplete="off">
+            </div>
+            
+            <button onclick="startGame()">Mulai Bermain</button>
+            <p class="hint">💡 Hint: Coba ketik nama "IRSYAD" untuk mode spesial!</p>
+        </div>
+
+        <div id="game-screen" class="hidden">
+            <div class="header">
+                <h3>Pemain: <span id="display-name">Player</span></h3>
+                <h3>Skor: <span id="score">0</span></h3>
+            </div>
+
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                
+                <div id="overlay" class="hidden">
+                    <h2 id="overlay-text">PAUSED</h2>
+                    <p id="overlay-sub">Tekan Spasi untuk lanjut</p>
+                </div>
+            </div>
+
+            <div class="controls-info">
+                <p>⬅️⬆️⬇️➡️ Gerak</p>
+                <p><b>[SPASI]</b> Pause/Resume</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
